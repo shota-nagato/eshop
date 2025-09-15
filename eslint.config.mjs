@@ -1,4 +1,4 @@
-import nx from '@nx/eslint-plugin';
+import nx from '@nx/eslint-plugin'
 
 export default [
   ...nx.configs['flat/base'],
@@ -17,8 +17,8 @@ export default [
           allow: ['^.*/eslint(\\.base)?\\.config\\.[cm]?[jt]s$'],
           depConstraints: [
             {
-              sourceTag: '*',
-              onlyDependOnLibsWithTags: ['*'],
+              sourceTag: 'type:service',
+              onlyDependOnLibsWithTags: ['type:package', 'type:service'],
             },
           ],
         },
@@ -39,4 +39,4 @@ export default [
     // Override or add rules here
     rules: {},
   },
-];
+]
